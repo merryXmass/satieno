@@ -1,0 +1,25 @@
+{
+    "name": "Dominique Salas",
+    "age": 41,
+    "address": {
+        "street": "Rocha Summit",
+        "city": "North Douglasshire",
+        "state": "Idaho",
+        "zip": "04982"
+    },
+    "contact": {
+        "phone": "648-782-4924",
+        "servicePhone": "800685377"
+    },
+    "birthday": "1984-30-12",
+    "ip": "84.29.74.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard thing benefit finally despite whatever. Really else office technology born commercial far. Simple red director later.",
+        "bio": "Reason message three science while discover population. Child next suggest pull somebody during. Measure allow we close suggest direction summer.\nBig no job skin west rise."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
