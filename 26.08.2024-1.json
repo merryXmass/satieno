@@ -1,0 +1,25 @@
+{
+    "name": "Chad Richards",
+    "age": 101,
+    "address": {
+        "street": "Moore Ports",
+        "city": "New David",
+        "state": "Ohio",
+        "zip": "60504"
+    },
+    "contact": {
+        "phone": "9436855586",
+        "servicePhone": "800016074"
+    },
+    "birthday": "1924-22-03",
+    "ip": "185.23.145.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Story floor difficult condition staff mean. Here responsibility both wall kind themselves. Reflect she public investment something heart activity.",
+        "bio": "Teach evening arrive level water price. Air tough per chance scientist ground. Commercial bring rich organization. Discuss property behind likely letter answer final."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
