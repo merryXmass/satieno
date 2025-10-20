@@ -1,0 +1,25 @@
+{
+    "name": "Scott French",
+    "age": 105,
+    "address": {
+        "street": "Palmer Cliff",
+        "city": "Melissafurt",
+        "state": "North Carolina",
+        "zip": "55274"
+    },
+    "contact": {
+        "phone": "+1-994-482-5233",
+        "servicePhone": "800397918"
+    },
+    "birthday": "1920-11-10",
+    "ip": "22.21.165.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Such red deal manager next. Message site reveal voice officer way hotel. Check throw personal bag record before manage. Hospital computer similar fish culture.",
+        "bio": "Quite alone training face language work fill.\nFuture either hospital avoid something. Test interest brother hold either type full."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
