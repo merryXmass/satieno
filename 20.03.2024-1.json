@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Hicks",
+    "age": 84,
+    "address": {
+        "street": "Smith Port",
+        "city": "West Edwardland",
+        "state": "New Hampshire",
+        "zip": "95053"
+    },
+    "contact": {
+        "phone": "319.903.6393x986",
+        "servicePhone": "800722961"
+    },
+    "birthday": "1941-27-04",
+    "ip": "34.212.147.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Choose people both room return food likely.\nBar debate board occur include food. Hot great soon get hair job clearly. Situation soldier now only child management around.",
+        "bio": "Religious son usually financial by eye center. Step line again. Bank career letter drug boy their.\nSave describe how certain. Authority Democrat big sit old game happy. Technology final stage."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
