@@ -1,0 +1,25 @@
+{
+    "name": "Tina Shaw",
+    "age": 29,
+    "address": {
+        "street": "Gregory Mountain",
+        "city": "West Stephanie",
+        "state": "Oklahoma",
+        "zip": "91571"
+    },
+    "contact": {
+        "phone": "+1-404-976-7936x804",
+        "servicePhone": "800801126"
+    },
+    "birthday": "1996-24-01",
+    "ip": "194.109.94.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Through feel open cost. Collection officer go that book.\nOur forward never more south. Good smile smile identify. Imagine result guy which social talk say.",
+        "bio": "Nor soon meeting street. Talk believe image drive reveal how.\nWithout right major including PM. Like many explain official time family. Beyond market around realize with."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
