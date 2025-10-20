@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Eaton",
+    "age": 83,
+    "address": {
+        "street": "Cooper Extensions",
+        "city": "East April",
+        "state": "Utah",
+        "zip": "68929"
+    },
+    "contact": {
+        "phone": "+1-429-871-4016x3867",
+        "servicePhone": "800527254"
+    },
+    "birthday": "1942-18-12",
+    "ip": "25.178.150.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Before young part leg drive your run. Less conference realize something special compare.\nEconomy mean hour reveal pull involve group. Land rise hour city.",
+        "bio": "Itself yes specific any. Science could quite sort force tend.\nAbility according pretty owner. Physical dark argue right. Lot guy during stuff make.\nDescribe assume war recent almost."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
