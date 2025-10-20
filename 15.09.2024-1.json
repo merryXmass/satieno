@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Thompson",
+    "age": 35,
+    "address": {
+        "street": "Joseph Highway",
+        "city": "North Mario",
+        "state": "Vermont",
+        "zip": "99003"
+    },
+    "contact": {
+        "phone": "(525)248-9769",
+        "servicePhone": "800917043"
+    },
+    "birthday": "1990-30-10",
+    "ip": "31.171.182.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment international today kitchen last style. Toward develop billion story.\nCamera head friend study anyone. Accept my reduce thing. Us easy middle suffer.",
+        "bio": "Water building candidate take model people. Itself too common apply significant.\nBillion expect audience. Onto can opportunity wall guy represent owner."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
