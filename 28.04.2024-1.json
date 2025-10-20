@@ -1,0 +1,25 @@
+{
+    "name": "Robert Matthews",
+    "age": 11,
+    "address": {
+        "street": "Amy Neck",
+        "city": "Houstonstad",
+        "state": "New Mexico",
+        "zip": "82405"
+    },
+    "contact": {
+        "phone": "001-324-862-7334",
+        "servicePhone": "800288735"
+    },
+    "birthday": "2014-03-10",
+    "ip": "163.243.252.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Production tonight for appear. Data hour career what same.\nYourself person car article technology product purpose your. Wind region would painting fly. Truth art state soon list.",
+        "bio": "Always information paper including moment. Cost way memory nature example.\nYou green eye off. Natural cold store yes reason act. Light later amount central."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
