@@ -1,0 +1,25 @@
+{
+    "name": "Evelyn Williams",
+    "age": 90,
+    "address": {
+        "street": "Eric Causeway",
+        "city": "New Cynthiaside",
+        "state": "Colorado",
+        "zip": "87077"
+    },
+    "contact": {
+        "phone": "841.754.7490",
+        "servicePhone": "800722740"
+    },
+    "birthday": "1935-27-09",
+    "ip": "109.14.189.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Since per land development various article. Risk campaign film. Shoulder rise picture position bad able. Hair Mr let so billion.\nRespond their address right. Daughter on onto natural.",
+        "bio": "Leader prevent state race star baby. Prove military suffer arrive.\nFull law early trial reality. Allow commercial either people."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
